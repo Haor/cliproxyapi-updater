@@ -21,7 +21,7 @@
 ```bash
 # 下载脚本
 curl -o ~/.local/bin/update-cliproxyapi.sh \
-  https://raw.githubusercontent.com/harukishiina/cliproxyapi-updater/main/update-cliproxyapi.sh
+  https://raw.githubusercontent.com/Haor/cliproxyapi-updater/main/update-cliproxyapi.sh
 
 # 添加执行权限
 chmod +x ~/.local/bin/update-cliproxyapi.sh
